@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pure JS Form Validation</title>
+    <link rel="stylesheet" href="./style.css" />
+    <script src="./index.js" defer></script>
+  </head>
+  <body>
+    <div class="container">
+      <form class="js-form" novalidate>
+        <div class="form-group">
+          <label for="email">Email *</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            autocomplete="email"
+            required
+          />
+          <p class="error-message js-email-error-message"></p>
+        </div>
+
+        <div class="form-group">
+          <label for="country">Country *</label>
+          <select id="country" name="country" autocomplete="off" required>
+            <option value="" disabled selected>Select your country</option>
+            <option value="US">United States</option>
+            <option value="CA">Canada</option>
+            <option value="UK">United Kingdom</option>
+            <option value="AU">Australia</option>
+            <option value="DE">Germany</option>
+          </select>
+          <p class="error-message js-country-error-message"></p>
+        </div>
+
+        <div class="form-group">
+          <label for="postal-code">Postal Code *</label>
+          <input
+            type="text"
+            id="postal-code"
+            name="postal-code"
+            autocomplete="postal-code"
+            required
+          />
+          <p class="error-message js-postal-code-error-message"></p>
+        </div>
+
+        <div class="form-group">
+          <label for="password">Password *</label>
+          <input
+            type="password"
+            id="password"
+            name="password"
+            required
+            minlength="6"
+          />
+          <p class="error-message js-password-error-message"></p>
+        </div>
+
+        <div class="form-group">
+          <label for="password-confirm">Confirm Password *</label>
+          <input
+            type="password"
+            id="password-confirm"
+            name="password-confirm"
+            required
+          />
+          <p class="error-message js-password-confirm-error-message"></p>
+        </div>
+
+        <div class="form-group">
+          <button type="submit">Submit</button>
+        </div>
+      </form>
+
+      <p class="result-message js-result-message"></p>
+    </div>
+  </body>
+</html>

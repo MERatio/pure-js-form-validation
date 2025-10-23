@@ -1,0 +1,70 @@
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+.container {
+  margin: 0 auto;
+  padding: 20px;
+  max-width: 400px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.form-group:not(:first-child) {
+  margin-top: 15px;
+}
+
+label {
+  font-weight: bold;
+}
+
+input,
+select {
+  font-size: 1rem;
+  padding: 8px;
+  border: 2px solid #ccc;
+  border-radius: 4px;
+}
+
+input:user-valid,
+select:user-valid {
+  border-color: green;
+}
+
+input:user-invalid,
+select:user-invalid {
+  border-color: red;
+}
+
+.error-message {
+  height: 0.9rem;
+  color: red;
+  font-size: 0.9rem;
+}
+
+button {
+  width: 100%;
+  font-size: 1.1rem;
+  padding: 6px 12px;
+  cursor: pointer;
+}
+
+.result-message {
+  text-align: center;
+  margin-top: 20px;
+  font-weight: bold;
+}
+
+.result-message.valid {
+  color: green;
+}
+
+.result-message.invalid {
+  color: red;
+}
